@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "spotify-mcp-server": {
+      "command": "node",
+      "args": ["/Users/teephopdisawas/0.at/vs-code/project-2/build/spotify/index.js"],
+      "env": {}
+    },
+    "apple-music-mcp-server": {
+      "command": "node",
+      "args": ["/Users/teephopdisawas/0.at/vs-code/project-2/build/apple-music/index.js"],
+      "env": {}
+    },
+    "notes-mcp-server": {
+      "command": "node",
+      "args": ["/Users/teephopdisawas/0.at/vs-code/project-2/build/notes/index.js"],
+      "env": {}
+    },
+    "calendar-mcp-server": {
+      "command": "node",
+      "args": ["/Users/teephopdisawas/0.at/vs-code/project-2/build/calendar/index.js"],
+      "env": {}
+    },
+    "facetime-mcp-server": {
+      "command": "node",
+      "args": ["/Users/teephopdisawas/0.at/vs-code/project-2/build/facetime/index.js"],
+      "env": {}
+    },
+    "contacts-mcp-server": {
+      "command": "node",
+      "args": ["/Users/teephopdisawas/0.at/vs-code/project-2/build/contacts/index.js"],
+      "env": {}
+    }
+  }
+}

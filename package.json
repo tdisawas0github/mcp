@@ -1,0 +1,37 @@
+{
+  "name": "macos-mcp-servers",
+  "version": "1.0.0",
+  "description": "MCP servers for macOS native applications",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "spotify": "node build/spotify/index.js",
+    "apple-music": "node build/apple-music/index.js",
+    "notes": "node build/notes/index.js",
+    "calendar": "node build/calendar/index.js",
+    "facetime": "node build/facetime/index.js",
+    "contacts": "node build/contacts/index.js"
+  },
+  "keywords": ["mcp", "macos", "spotify", "apple-music", "claude"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.7.2",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5"
+  },
+  "bin": {
+    "mcp-spotify": "./build/spotify/index.js",
+    "mcp-apple-music": "./build/apple-music/index.js", 
+    "mcp-notes": "./build/notes/index.js",
+    "mcp-calendar": "./build/calendar/index.js",
+    "mcp-facetime": "./build/facetime/index.js",
+    "mcp-contacts": "./build/contacts/index.js"
+  }
+}

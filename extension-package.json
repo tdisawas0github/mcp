@@ -1,0 +1,72 @@
+{
+  "name": "macos-mcp-servers",
+  "displayName": "macOS MCP Servers for GitHub Copilot",
+  "description": "Enable GitHub Copilot to control macOS native apps (Spotify, Apple Music, Notes, Calendar, FaceTime, Contacts)",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "macos-mcp.spotify.getCurrentTrack",
+        "title": "Get Current Spotify Track"
+      },
+      {
+        "command": "macos-mcp.spotify.playPause",
+        "title": "Spotify Play/Pause"
+      },
+      {
+        "command": "macos-mcp.notes.createNote",
+        "title": "Create Apple Note"
+      },
+      {
+        "command": "macos-mcp.calendar.getTodayEvents",
+        "title": "Get Today's Calendar Events"
+      },
+      {
+        "command": "macos-mcp.contacts.searchContacts",
+        "title": "Search Contacts"
+      },
+      {
+        "command": "macos-mcp.facetime.startCall",
+        "title": "Start FaceTime Call"
+      }
+    ],
+    "configuration": {
+      "title": "macOS MCP Servers",
+      "properties": {
+        "macosMcp.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable macOS MCP server integration"
+        },
+        "macosMcp.projectPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the macOS MCP servers project"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "16.x",
+    "typescript": "^5.1.6"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

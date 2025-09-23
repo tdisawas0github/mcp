@@ -1,0 +1,112 @@
+{
+  "name": "macos-mcp-servers-vscode",
+  "displayName": "macOS MCP Servers for GitHub Copilot",
+  "description": "Enable GitHub Copilot to control macOS native apps (Spotify, Apple Music, Notes, Calendar, FaceTime, Contacts)",
+  "version": "1.0.0",
+  "publisher": "your-publisher-name",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other",
+    "AI"
+  ],
+  "keywords": [
+    "macos",
+    "spotify",
+    "apple music",
+    "notes",
+    "calendar",
+    "facetime",
+    "contacts",
+    "copilot",
+    "mcp"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "macos-mcp.spotify.getCurrentTrack",
+        "title": "Get Current Spotify Track",
+        "category": "macOS MCP"
+      },
+      {
+        "command": "macos-mcp.spotify.playPause",
+        "title": "Spotify Play/Pause",
+        "category": "macOS MCP"
+      },
+      {
+        "command": "macos-mcp.notes.createNote",
+        "title": "Create Apple Note",
+        "category": "macOS MCP"
+      },
+      {
+        "command": "macos-mcp.calendar.getTodayEvents",
+        "title": "Get Today's Calendar Events",
+        "category": "macOS MCP"
+      },
+      {
+        "command": "macos-mcp.contacts.searchContacts",
+        "title": "Search Contacts",
+        "category": "macOS MCP"
+      },
+      {
+        "command": "macos-mcp.facetime.startCall",
+        "title": "Start FaceTime Call",
+        "category": "macOS MCP"
+      }
+    ],
+    "configuration": {
+      "title": "macOS MCP Servers",
+      "properties": {
+        "macosMcp.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable macOS MCP server integration"
+        },
+        "macosMcp.projectPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the macOS MCP servers dist directory"
+        },
+        "macosMcp.autoDetectPath": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically detect project path from workspace"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/node": "16.x",
+    "@types/vscode": "^1.80.0",
+    "@typescript-eslint/eslint-plugin": "^6.4.1",
+    "@typescript-eslint/parser": "^6.4.1",
+    "eslint": "^8.47.0",
+    "typescript": "^5.1.6",
+    "vsce": "^2.15.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/macos-mcp-servers.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/macos-mcp-servers/issues"
+  },
+  "homepage": "https://github.com/yourusername/macos-mcp-servers#readme",
+  "license": "MIT"
+}
