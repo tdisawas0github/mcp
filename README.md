@@ -2,6 +2,10 @@
 
 A collection of Model Context Protocol (MCP) servers that enable Claude Desktop to interact with native macOS applications including Spotify, Apple Music, Notes, Calendar, FaceTime, and Contacts.
 
+<a href="https://glama.ai/mcp/servers/@tdisawas0github/mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@tdisawas0github/mcp/badge" alt="macOS Servers MCP server" />
+</a>
+
 ## Overview
 
 This project provides 6 MCP servers that bridge the gap between Claude Desktop and your macOS native applications, with **full GitHub Copilot integration** for VS Code users:
